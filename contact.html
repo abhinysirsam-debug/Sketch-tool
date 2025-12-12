@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with SketchArt. We're here to help with questions, feedback, or support.">
+    <title>Contact Us - SketchArt Photo to Sketch Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="currentColor" opacity="0.1"/>
+                    <path d="M12 28L18 12L24 28M14.5 23H21.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="28" cy="12" r="4" fill="currentColor"/>
+                </svg>
+                <span>SketchArt</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="privacy.html" class="nav-link">Privacy</a>
+                <a href="disclaimer.html" class="nav-link">Disclaimer</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.657 4.343L14.243 5.757M5.757 14.243L4.343 15.657M15.657 15.657L14.243 14.243M5.757 5.757L4.343 4.343" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content fade-in">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container fade-in">
+                    <h2>Send Us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                minlength="2"
+                                placeholder="John Doe"
+                            >
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required
+                                placeholder="john@example.com"
+                            >
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input 
+                                type="text" 
+                                id="subject" 
+                                name="subject" 
+                                required
+                                minlength="5"
+                                placeholder="How can we help you?"
+                            >
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                required
+                                minlength="10"
+                                placeholder="Tell us more about your question or feedback..."
+                            ></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Send Message
+                        </button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage" style="display: none;">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#10b981" opacity="0.1"/>
+                            <path d="M16 24L21 29L32 18" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting us. We'll get back to you as soon as possible.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container fade-in">
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M28 22.6667V26.6667C28.0009 27.0578 27.9176 27.4446 27.7558 27.8014C27.5941 28.1582 27.3579 28.4768 27.0629 28.7359C26.768 28.995 26.421 29.1888 26.0454 29.3049C25.6698 29.421 25.2742 29.457 24.8833 29.4107C20.757 28.9577 16.8083 27.5362 13.3417 25.2667C10.1253 23.2057 7.39453 20.4749 5.33333 17.2583C3.05833 13.7761 1.63651 9.80802 1.18917 5.66667C1.14301 5.27724 1.17877 4.88315 1.29423 4.50869C1.40969 4.13423 1.60255 3.78818 1.86035 3.4937C2.11816 3.19922 2.43508 2.96326 2.79032 2.80123C3.14556 2.6392 3.53078 2.5552 3.92083 2.55556H7.92083C8.5825 2.54905 9.22348 2.77081 9.73281 3.18254C10.2421 3.59426 10.5878 4.16862 10.7083 4.8C10.9343 6.06112 11.3081 7.29429 11.8208 8.47222C12.0052 8.92784 12.054 9.42685 11.9612 9.90921C11.8683 10.3916 11.6378 10.8371 11.2958 11.1917L9.61667 12.8708C11.5417 16.2013 14.3487 19.0083 17.6792 20.9333L19.3583 19.2542C19.7129 18.9122 20.1584 18.6817 20.6408 18.5888C21.1232 18.496 21.6222 18.5448 22.0778 18.7292C23.2557 19.2419 24.4889 19.6157 25.75 19.8417C26.3865 19.9631 26.9644 20.3137 27.3762 20.8292C27.7881 21.3447 28.0062 21.9924 28 22.6667Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Give Us a Call</h3>
+                        <p>We're available Monday to Friday</p>
+                        <a href="tel:+1234567890" class="info-link">+1 (234) 567-890</a>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M4 9L16 17L28 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p>We'll respond within 24 hours</p>
+                        <a href="mailto:support@sketchart.com" class="info-link">support@sketchart.com</a>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M28 13.3333C28 22.6667 16 30.6667 16 30.6667C16 30.6667 4 22.6667 4 13.3333C4 10.1508 5.26428 7.09851 7.51472 4.84806C9.76516 2.59762 12.8174 1.33334 16 1.33334C19.1826 1.33334 22.2348 2.59762 24.4853 4.84806C26.7357 7.09851 28 10.1508 28 13.3333Z" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="16" cy="13.3333" r="4" stroke="currentColor" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <h3>Visit Our Office</h3>
+                        <p>Come say hello at our HQ</p>
+                        <a href="#" class="info-link">123 Creative Street, Design City, DC 12345</a>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="16" cy="16" r="13.3333" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M16 8V16L21.3333 18.6667" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Business Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p class="info-link">Saturday - Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Help -->
+            <div class="help-section fade-in">
+                <h2>Need Quick Answers?</h2>
+                <p>Check out our FAQ section for instant answers to common questions about using the photo to sketch converter.</p>
+                <a href="index.html#faq" class="btn btn-secondary">View FAQ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-brand">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="currentColor" opacity="0.1"/>
+                            <path d="M12 28L18 12L24 28M14.5 23H21.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="28" cy="12" r="4" fill="currentColor"/>
+                        </svg>
+                        <span>SketchArt</span>
+                    </div>
+                    <p class="footer-description">Transform your photos into stunning pencil sketches with our free, privacy-first online tool. No uploads, no registration required.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 14.9912 3.65684 19.1283 8.4375 19.8785V12.8906H5.89844V10H8.4375V7.79688C8.4375 5.29063 9.93047 3.90625 12.2146 3.90625C13.3084 3.90625 14.4531 4.10156 14.4531 4.10156V6.5625H13.1922C11.95 6.5625 11.5625 7.3334 11.5625 8.125V10H14.3359L13.8926 12.8906H11.5625V19.8785C16.3432 19.1283 20 14.9912 20 10Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.29 18.25C13.837 18.25 17.965 12.0082 17.965 6.57C17.965 6.39333 17.965 6.21667 17.953 6.04333C18.7562 5.46442 19.4493 4.74606 20 3.92333C19.2512 4.25396 18.4567 4.47216 17.643 4.56833C18.4998 4.05742 19.1409 3.24678 19.447 2.29333C18.6417 2.76613 17.7607 3.10121 16.842 3.28333C16.2234 2.63303 15.405 2.20276 14.5136 2.06003C13.6222 1.9173 12.7075 2.07005 11.9116 2.49375C11.1157 2.91744 10.4817 3.5896 10.1053 4.40615C9.72895 5.2227 9.62881 6.13939 9.823 7.01833C8.26161 6.93757 6.73409 6.5269 5.34327 5.81215C3.95244 5.0974 2.72868 4.09634 1.758 2.86833C1.27504 3.70753 1.11868 4.6906 1.31632 5.63686C1.51396 6.58313 2.05306 7.42305 2.83 8.00333C2.17826 7.98404 1.54049 7.80652 0.974 7.48583V7.53583C0.974027 8.48608 1.31275 9.40547 1.92909 10.1335C2.54543 10.8615 3.39903 11.3507 4.334 11.515C3.73007 11.6602 3.10148 11.683 2.487 11.5817C2.75863 12.4115 3.28305 13.1351 3.98824 13.6513C4.69343 14.1675 5.54474 14.4512 6.42 14.465C4.89144 15.6523 3.00264 16.2977 1.056 16.295C0.704176 16.295 0.352811 16.2742 0.00399995 16.2333C1.98131 17.4864 4.27862 18.1522 6.623 18.15" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 1.80078C12.6719 1.80078 12.9883 1.8125 14.0391 1.85938C15.0156 1.90234 15.543 2.06641 15.8945 2.20313C16.3594 2.38281 16.6953 2.60156 17.043 2.94922C17.3945 3.30078 17.6094 3.63281 17.7891 4.09766C17.9258 4.44922 18.0898 4.98047 18.1328 5.95313C18.1797 7.00781 18.1914 7.32422 18.1914 9.99219C18.1914 12.6641 18.1797 12.9805 18.1328 14.0313C18.0898 15.0078 17.9258 15.5352 17.7891 15.8867C17.6094 16.3516 17.3906 16.6875 17.043 17.0352C16.6914 17.3867 16.3594 17.6016 15.8945 17.7813C15.543 17.918 15.0117 18.082 14.0391 18.125C12.9844 18.1719 12.668 18.1836 10 18.1836C7.32813 18.1836 7.01172 18.1719 5.96094 18.125C4.98438 18.082 4.45703 17.918 4.10547 17.7813C3.64063 17.6016 3.30469 17.3828 2.95703 17.0352C2.60547 16.6836 2.39063 16.3516 2.21094 15.8867C2.07422 15.5352 1.91016 15.0039 1.86719 14.0313C1.82031 12.9766 1.80859 12.6602 1.80859 9.99219C1.80859 7.32031 1.82031 7.00391 1.86719 5.95313C1.91016 4.97656 2.07422 4.44922 2.21094 4.09766C2.39063 3.63281 2.60938 3.29688 2.95703 2.94922C3.30859 2.59766 3.64063 2.38281 4.10547 2.20313C4.45703 2.06641 4.98828 1.90234 5.96094 1.85938C7.01172 1.8125 7.32813 1.80078 10 1.80078ZM10 0C7.28516 0 6.94531 0.0117187 5.87891 0.0585938C4.81641 0.105469 4.08594 0.277344 3.45313 0.523438C2.79297 0.78125 2.23438 1.12109 1.67969 1.67969C1.12109 2.23438 0.78125 2.79297 0.523438 3.44922C0.277344 4.08594 0.105469 4.8125 0.0585938 5.875C0.0117188 6.94531 0 7.28516 0 10C0 12.7148 0.0117188 13.0547 0.0585938 14.1211C0.105469 15.1836 0.277344 15.9141 0.523438 16.5469C0.78125 17.207 1.12109 17.7656 1.67969 18.3203C2.23438 18.875 2.79297 19.2188 3.44922 19.4727C4.08594 19.7188 4.8125 19.8906 5.875 19.9375C6.94141 19.9844 7.28125 19.9961 9.99609 19.9961C12.7109 19.9961 13.0508 19.9844 14.1172 19.9375C15.1797 19.8906 15.9102 19.7188 16.543 19.4727C17.1992 19.2188 17.7578 18.875 18.3125 18.3203C18.8672 17.7656 19.2109 17.207 19.4648 16.5508C19.7109 15.9141 19.8828 15.1875 19.9297 14.125C19.9766 13.0586 19.9883 12.7188 19.9883 10.0039C19.9883 7.28906 19.9766 6.94922 19.9297 5.88281C19.8828 4.82031 19.7109 4.08984 19.4648 3.45703C19.2188 2.79297 18.8789 2.23438 18.3203 1.67969C17.7656 1.125 17.207 0.78125 16.5508 0.527344C15.9141 0.28125 15.1875 0.109375 14.125 0.0625C13.0547 0.0117187 12.7148 0 10 0Z" fill="currentColor"/>
+                                <path d="M10 4.86328C7.16406 4.86328 4.86328 7.16406 4.86328 10C4.86328 12.8359 7.16406 15.1367 10 15.1367C12.8359 15.1367 15.1367 12.8359 15.1367 10C15.1367 7.16406 12.8359 4.86328 10 4.86328ZM10 13.332C8.15625 13.332 6.66797 11.8438 6.66797 10C6.66797 8.15625 8.15625 6.66797 10 6.66797C11.8438 6.66797 13.332 8.15625 13.332 10C13.332 11.8438 11.8438 13.332 10 13.332Z" fill="currentColor"/>
+                                <path d="M16.5391 4.66016C16.5391 5.32422 16.0039 5.85547 15.3438 5.85547C14.6797 5.85547 14.1484 5.32031 14.1484 4.66016C14.1484 3.99609 14.6836 3.46484 15.3438 3.46484C16.0039 3.46484 16.5391 4 16.5391 4.66016Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18.5195 0H1.47656C0.660156 0 0 0.644531 0 1.44141V18.5547C0 19.3516 0.660156 20 1.47656 20H18.5195C19.3359 20 20 19.3516 20 18.5586V1.44141C20 0.644531 19.3359 0 18.5195 0ZM5.93359 17.043H2.96484V7.49609H5.93359V17.043ZM4.44922 6.19531C3.49609 6.19531 2.72656 5.42578 2.72656 4.47656C2.72656 3.52734 3.49609 2.75781 4.44922 2.75781C5.39844 2.75781 6.16797 3.52734 6.16797 4.47656C6.16797 5.42188 5.39844 6.19531 4.44922 6.19531ZM17.043 17.043H14.0781V12.4023C14.0781 11.2969 14.0586 9.87109 12.5352 9.87109C10.9922 9.87109 10.7578 11.0781 10.7578 12.3242V17.043H7.79297V7.49609H10.6406V8.80078H10.6797C11.0742 8.05078 12.043 7.25781 13.4844 7.25781C16.4883 7.25781 17.043 9.23438 17.043 11.8047V17.043Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Tool & Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#converter">Photo to Sketch</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="about.html">How It Works</a></li>
+                        <li><a href="contact.html">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Stay Updated</h4>
+                    <p class="newsletter-text">Subscribe to get updates on new features and tips.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-newsletter">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 10L9 10M19 10L15 6M19 10L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SketchArt. All rights reserved.</p>
+                <p>Made with ❤️ for creative minds</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
